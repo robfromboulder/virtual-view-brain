@@ -15,4 +15,4 @@ Everything between the settled plan and a closed item.
   * create PR, review, merge
 * re-measure the baseline queries and traffic in a few months
 * mini-brain closeout — note deviations and reversals here; `VV_WORK_CLOSEOUT.md` consumes them
-* follow-on channels: trino-plugin-index, awesome-mcp-servers, awesome-data-contracts
+* follow-on channels: research each in the FINDINGS table, then submit or split into its own work item

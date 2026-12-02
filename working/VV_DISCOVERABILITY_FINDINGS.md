@@ -79,6 +79,16 @@ Descriptions approved by Rob on 2026-12-01:
 - **Large topics for reach** — `ai-agents` (364,523 repos), `mcp` and `java` as page placements were rejected: a low-star repo is never seen on those pages. `mcp` and `java` stay only as tokens.
 - **`presto` and `starburst` topics** — rejected: Presto is outside the ecosystem's scope, and `starburst` could read as official endorsement, which every README disclaims.
 
+## Follow-on channels
+
+Lists where a repo could be added, found during this item's research and left out of its scope. Each needs its own look at submission rules before anything is submitted.
+
+| Channel | Repo it fits | What it is | Not yet known |
+|---|---|---|---|
+| nineinchnick/trino-plugin-index | viewzoo | "A list of third-party Trino plugins and Trino versions they're compatible with" (2 stars on 2026-12-01); its owner also maintains several Trino connectors | How entries are added, and whether a Trino-version column suits viewzoo's per-version releases |
+| An awesome-mcp-servers list | viewmapper | Curated lists of MCP servers; several repos use the name | Which list is the main one, its categories, and its submission rules |
+| AltimateAI/awesome-data-contracts | virtual-view-manifesto | "A curated list of awesome blogs, videos, tools and resources about Data Contracts" (205 stars on 2026-12-01) | Its submission rules, and whether a written guide fits its sections |
+
 ## What this doesn't solve
 
 - Broad queries ("trino", "sql views", "view dependencies") rank by stars, and wording can't lift these repos there.
