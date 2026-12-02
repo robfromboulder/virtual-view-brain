@@ -61,13 +61,13 @@ GitHub repo search, best match, ranks in the top 50 (total results in parenthese
 | Style | No closing period, matching Rob's other repos |
 
 - **Keeps what ranks.** "Trino" and "views" stay in the viewzoo and viewmapper descriptions, which lead "trino views" today.
-- **Adds the missing query words.** Connector and metastore for viewzoo; lineage, dependencies, MCP, Claude and Mermaid for viewmapper; virtual views, schema evolution and zero downtime for the manifesto.
+- **Adds the missing query words.** Connector and metastore for viewzoo; dependencies, MCP, Claude and Mermaid for viewmapper, with lineage carried by its topics only; virtual views, schema evolution and zero downtime for the manifesto.
 - **Small topic pages over large ones.** At these star counts a repo is seen on `trino-plugin`, `sql-views`, `metastore` and `virtual-views`, not on `mcp` or `java`; the large topics stay only as plain-search tokens.
 
 Descriptions approved by Rob on 2026-12-01:
 
 - viewzoo: "Trino connector that stores views in PostgreSQL or files in git, without a Hive metastore or object storage"
-- viewmapper: "Agentic mapper for Trino view dependencies and lineage, with Mermaid diagrams in Claude through MCP"
+- viewmapper: "Agentic mapper for Trino view dependencies, with Mermaid diagrams in Claude through MCP"
 - virtual-view-manifesto: "Virtual views: use SQL views as data contracts for apps and agents, with zero-downtime schema evolution"
 - virtual-view-brain: "Long-term project memory for AI coding agents working on virtual views for Trino". It carries "virtual views", the term all four descriptions or topics now share, and "project memory", mini-brain-toolkit's search phrase; the `mini-brain` topic carries the brain's own name into plain search.
 
@@ -75,10 +75,11 @@ Descriptions approved by Rob on 2026-12-01:
 
 - **A colon-led brain description** — "Mini-brain for the virtual view projects on Trino: long-term project memory for AI coding agents" was rejected by Rob: it reads as though Trino might be the long-term memory.
 - **Other brain descriptions without a colon** — "Long-term memory for AI coding agents working on virtual view projects for Trino" drops "project memory" and the plural "virtual views"; "Mini-brain that gives AI coding agents long-term memory of the virtual view projects for Trino" spends its opening on a name the `mini-brain` topic already carries.
+- **"Lineage" in viewmapper's description** — "Agentic mapper for Trino view dependencies and lineage, with Mermaid diagrams in Claude through MCP" wrapped to four lines in the About box, leaving "MCP" alone on the last. Rob also cut "lineage" as a word the project doesn't use much, and kept the `lineage` and `data-lineage` topics, which still match the word in plain search.
 - **Large topics for reach** — `ai-agents` (364,523 repos), `mcp` and `java` as page placements were rejected: a low-star repo is never seen on those pages. `mcp` and `java` stay only as tokens.
 - **`presto` and `starburst` topics** — rejected: Presto is outside the ecosystem's scope, and `starburst` could read as official endorsement, which every README disclaims.
 
 ## What this doesn't solve
 
 - Broad queries ("trino", "sql views", "view dependencies") rank by stars, and wording can't lift these repos there.
-- "Lineage" usually means column-level lineage; viewmapper maps view-level dependencies, so a searcher wanting columns may land and leave.
+- "Lineage" usually means column-level lineage; viewmapper maps view-level dependencies, so a searcher reaching it through the lineage topics may want columns and leave.

@@ -15,7 +15,7 @@ See `VV_DISCOVERABILITY_FINDINGS.md` in this directory for the baseline, the dec
 | Repo | Description | Topics |
 |---|---|---|
 | viewzoo | Trino connector that stores views in PostgreSQL or files in git, without a Hive metastore or object storage | `virtual-views` `trino` `trino-plugin` `trino-connector` `trinodb` `sql-views` `views` `metastore` `hive-metastore` `postgresql` `git` `java` `sql` `data-engineering` |
-| viewmapper | Agentic mapper for Trino view dependencies and lineage, with Mermaid diagrams in Claude through MCP | `virtual-views` `trino` `trinodb` `sql-views` `views` `data-lineage` `lineage` `dependency-graph` `mermaid` `mcp` `mcp-server` `model-context-protocol` `claude` `claude-desktop` `langchain4j` `java` |
+| viewmapper | Agentic mapper for Trino view dependencies, with Mermaid diagrams in Claude through MCP | `virtual-views` `trino` `trinodb` `sql-views` `views` `data-lineage` `lineage` `dependency-graph` `mermaid` `mcp` `mcp-server` `model-context-protocol` `claude` `claude-desktop` `langchain4j` `java` |
 | virtual-view-manifesto | Virtual views: use SQL views as data contracts for apps and agents, with zero-downtime schema evolution | `virtual-views` `trino` `sql-views` `views` `sql` `data-contracts` `data-contract` `schema-evolution` `schema-migration` `zero-downtime` `iceberg` `data-architecture` `database-design` `postgresql` `manifesto` |
 | virtual-view-brain | Long-term project memory for AI coding agents working on virtual views for Trino | `virtual-views` `mini-brain` `trino` `project-memory` `claude-code` `claude-md` `context-engineering` |
 | mini-brain-toolkit | Unchanged | Replace `architecture` with `mini-brain`; the other 19 stay |

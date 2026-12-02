@@ -32,3 +32,21 @@ Rob, with Claude as co-author, carried the search tuning just done for mini-brai
 - README openings: the manifesto's defining sentence in `sections/00-header.md`, and a text paragraph for the brain's image-only README.
 - The checks in `VV_DISCOVERABILITY_TESTING.md` beyond the topic search: About boxes, topic pages and pinned profile cards seen in a browser.
 - Re-measure against the baseline in a few months.
+
+---
+
+# viewmapper's description drops "lineage" (2026-12-01)
+
+**Session ID**: `9ff44782-e7ea-4880-9895-e81cef756053`
+
+Rob, with Claude as co-author, checked the new descriptions in each repo's About box. Only viewmapper's bothered him, and its description now reads "Agentic mapper for Trino view dependencies, with Mermaid diagrams in Claude through MCP".
+
+## Turn by turn
+
+- Rob's screenshot showed viewmapper's description wrapping to four lines with "MCP" alone on the last, above seven rows of topics. He also didn't love "lineage", a word the project doesn't use much.
+- Claude offered two shorter descriptions with their estimated wraps, recommending the one that only drops "and lineage", which fits three lines and keeps every other query word. It also suggested dropping the `lineage` and `data-lineage` topics, at the cost of "trino lineage", the easiest query to win.
+- Rob chose the recommended description and kept both lineage topics. Topics match query words as whole tokens, so `lineage` alone keeps viewmapper eligible for "trino lineage".
+
+## Decisions
+
+- viewmapper description without "lineage"; both lineage topics stay (Rob).
