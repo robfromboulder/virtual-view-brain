@@ -17,7 +17,7 @@ See `VV_DISCOVERABILITY_FINDINGS.md` in this directory for the baseline, the dec
 | viewzoo | Trino connector that stores views in PostgreSQL or files in git, without a Hive metastore or object storage | `virtual-views` `trino` `trino-plugin` `trino-connector` `trinodb` `sql-views` `views` `metastore` `hive-metastore` `postgresql` `git` `java` `sql` `data-engineering` |
 | viewmapper | Agentic mapper for Trino view dependencies and lineage, with Mermaid diagrams in Claude through MCP | `virtual-views` `trino` `trinodb` `sql-views` `views` `data-lineage` `lineage` `dependency-graph` `mermaid` `mcp` `mcp-server` `model-context-protocol` `claude` `claude-desktop` `langchain4j` `java` |
 | virtual-view-manifesto | Virtual views: use SQL views as data contracts for apps and agents, with zero-downtime schema evolution | `virtual-views` `trino` `sql-views` `views` `sql` `data-contracts` `data-contract` `schema-evolution` `schema-migration` `zero-downtime` `iceberg` `data-architecture` `database-design` `postgresql` `manifesto` |
-| virtual-view-brain | Open: see below | `virtual-views` `mini-brain` `trino` `project-memory` `claude-code` `claude-md` `context-engineering` |
+| virtual-view-brain | Long-term project memory for AI coding agents working on virtual views for Trino | `virtual-views` `mini-brain` `trino` `project-memory` `claude-code` `claude-md` `context-engineering` |
 | mini-brain-toolkit | Unchanged | Replace `architecture` with `mini-brain`; the other 19 stay |
 
 **README openings (step 2, later).**
@@ -41,7 +41,7 @@ No automated tests read descriptions or topics. Checks by hand are in `VV_DISCOV
 
 ## Implementation sequence
 
-1. Settle the virtual-view-brain description.
+1. Settle the virtual-view-brain description. Done 2026-12-01.
 2. Set descriptions and topics with `gh repo edit` for the four repos and the toolkit's topic swap.
 3. Check the About boxes and the `virtual-views` and `mini-brain` topic pages.
 4. Later: README openings, each through a PR in its own repo.
@@ -56,4 +56,4 @@ No automated tests read descriptions or topics. Checks by hand are in `VV_DISCOV
 
 ## Open issues
 
-1. The virtual-view-brain description, with no colon, and not readable as Trino being the memory. Rob's starting point: "Long-term memory for agents working on virtual view projects using Trino".
+None.

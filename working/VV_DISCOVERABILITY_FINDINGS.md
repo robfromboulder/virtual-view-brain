@@ -69,10 +69,12 @@ Descriptions approved by Rob on 2026-12-01:
 - viewzoo: "Trino connector that stores views in PostgreSQL or files in git, without a Hive metastore or object storage"
 - viewmapper: "Agentic mapper for Trino view dependencies and lineage, with Mermaid diagrams in Claude through MCP"
 - virtual-view-manifesto: "Virtual views: use SQL views as data contracts for apps and agents, with zero-downtime schema evolution"
+- virtual-view-brain: "Long-term project memory for AI coding agents working on virtual views for Trino". It carries "virtual views", the term all four descriptions or topics now share, and "project memory", mini-brain-toolkit's search phrase; the `mini-brain` topic carries the brain's own name into plain search.
 
 ## Alternatives considered
 
 - **A colon-led brain description** — "Mini-brain for the virtual view projects on Trino: long-term project memory for AI coding agents" was rejected by Rob: it reads as though Trino might be the long-term memory.
+- **Other brain descriptions without a colon** — "Long-term memory for AI coding agents working on virtual view projects for Trino" drops "project memory" and the plural "virtual views"; "Mini-brain that gives AI coding agents long-term memory of the virtual view projects for Trino" spends its opening on a name the `mini-brain` topic already carries.
 - **Large topics for reach** — `ai-agents` (364,523 repos), `mcp` and `java` as page placements were rejected: a low-star repo is never seen on those pages. `mcp` and `java` stay only as tokens.
 - **`presto` and `starburst` topics** — rejected: Presto is outside the ecosystem's scope, and `starburst` could read as official endorsement, which every README disclaims.
 
